@@ -1,3 +1,24 @@
+ComfyUI-RX6600-Linux-Optimization
+
+Optimized workflow and settings for running Stable Diffusion XL (SDXL) on an AMD Radeon RX 6600 (8GB) in Linux Mint/Ubuntu.
+Performance Highlights
+
+    Speed: ~4.20s/it (Batch 4) | 22s total for 4 images.
+
+    Technology: SDXL Lightning (8-step) + Non-latent Upscale.
+
+    Generation Resolution: 640x1120 (Upscaled to 1080x1920).
+
+Environment Variables (ROCm)
+
+The following flags ensure the RX 6600 is correctly recognized:
+
+    HSA_OVERRIDE_GFX_VERSION=10.3.0
+
+    PYTORCH_ROCM_ARCH=gfx1030
+
+==========================================================================
+
 <div align="center">
 
 # ComfyUI
