@@ -1,0 +1,31 @@
+# --- Pastas Gigantes (NUNCA subir para o Git) ---
+/models/
+/venv/
+.venv/
+/output/
+/input/
+/temp/
+/user/
+
+# --- Arquivos de Configuração do Sistema/IDE ---
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+*.log
+uv.lock
+
+# --- Custom Nodes (Geralmente baixamos via Manager) ---
+# Se você criou um nó próprio, remova a linha abaixo.
+/custom_nodes/
+
+# --- O QUE VOCÊ DEVE MANTER NO GIT (Não ignore estes) ---
+# O Git vai ignorar tudo acima, mas vai permitir que você suba:
+# 1. Seus scripts .sh
+# 2. Seus arquivos .json (workflows do Comfy)
+# 3. Seus arquivos .md (documentação)
+
+!*.sh
+!*.json
+!README.md
